@@ -1,3 +1,4 @@
+App/** filter=lfs diff=lfs merge=lfs -text
 /App/Chrome-bin-108.0.5359.29/108.0.5359.29/chrome.dll filter=lfs diff=lfs merge=lfs -text
 /App/Chrome-bin-157.0.8103.51/108.0.5359.29/chrome.dll filter=lfs diff=lfs merge=lfs -text
 /App/Chrome-bin-157.0.8103.51/157.0.8103.51/chrome.dll filter=lfs diff=lfs merge=lfs -text
