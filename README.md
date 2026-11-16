@@ -18,11 +18,10 @@ D:\GoogleChromePortable64_157.0.8103.51\
 
 二、怎么用
 双击「启动 Chrome（选版本）.bat」，会弹出版本列表：
-- 单击选版本，点「启动」；或双击列表项直接启动。
+- 单击选版本，点「启动」；或双击列表项直接启动。【如果启动不了，则首先要执行git lfs pull， 拉取完整大小的文件】
 - 每个版本的浏览器数据存在 Data\Chrome-<版本号> 目录，互不干扰。
 - 勾选底部复选框后，会带 --allow-running-insecure-content --disable-web-security
   参数启动，用于内网 https 页面连 ws:// 这类被拦截的场景；访问公网站点时不要勾。
-【如果启动不了，则首先要执行git lfs pull， 拉取完整大小的文件】
 
 三、加新的版本
 把新版本的 Chrome-bin 文件夹放进 App 目录，命名为 Chrome-bin 或 Chrome-bin-版本号，
