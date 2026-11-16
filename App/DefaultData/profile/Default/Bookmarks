@@ -1,36 +1,3 @@
-{
-   "checksum": "2cf42d4f179a8b7766a445c1270dd4c0",
-   "roots": {
-      "bookmark_bar": {
-         "children": [ {
-            "date_added": "13028788410338143",
-            "id": "5",
-            "name": "PortableApps.com",
-            "type": "url",
-            "url": "http://portableapps.com/"
-         } ],
-         "date_added": "0",
-         "date_modified": "13028788410338143",
-         "id": "1",
-         "name": "Bookmarks bar",
-         "type": "folder"
-      },
-      "other": {
-         "children": [  ],
-         "date_added": "0",
-         "date_modified": "0",
-         "id": "2",
-         "name": "Other bookmarks",
-         "type": "folder"
-      },
-      "synced": {
-         "children": [  ],
-         "date_added": "13028788397005139",
-         "date_modified": "0",
-         "id": "4",
-         "name": "Mobile bookmarks",
-         "type": "folder"
-      }
-   },
-   "version": 1
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7deae3363e7b20a24539ef656afcaa157dcdbc8c3cf7a233b04da1214ecd2d2e
+size 906
