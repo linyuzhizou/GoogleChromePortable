@@ -17,6 +17,7 @@ D:\GoogleChromePortable64_157.0.8103.51\
 └─ chrome-version-picker.ps1
 
 二、怎么用
+【首先要执行git lfs pull， 拉取完整大小的文件】
 双击「启动 Chrome（选版本）.bat」，会弹出版本列表：
 - 单击选版本，点「启动」；或双击列表项直接启动。
 - 每个版本的浏览器数据存在 Data\Chrome-<版本号> 目录，互不干扰。
